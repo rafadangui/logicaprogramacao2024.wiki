@@ -14,7 +14,7 @@ Comandos em **algoritmos** são instruções que dizem ao computador o que fazer
 ## Comando de saída
 Comandos de saída em **algoritmos** são instruções que permitem exibir ou transmitir informações processadas pelo programa para o usuário ou outro sistema. Esses comandos são essenciais para fornecer feedback ao usuário, apresentando resultados de cálculos, mensagens de status, ou outros dados relevantes. As saídas podem ser exibidas na tela, gravadas em arquivos, ou enviadas a dispositivos externos.
 
-### Comando escreva no Portugol Studio
+### Comando ESCREVA no Portugol Studio
 No Portugol Studio, o comando escreva é utilizado para exibir informações no console. Este comando pode imprimir textos, variáveis e resultados de expressões. A função escreva não adiciona automaticamente uma nova linha após a mensagem; para isso, é necessário incluir o caractere de nova linha (\n).
 
 **Sintaxe do Comando escreva**
@@ -65,7 +65,7 @@ programa
 ## Comando de entrada
 Comandos de entrada em **algoritmos** são instruções que permitem ao usuário fornecer dados ao programa enquanto ele está em execução. Esses dados podem ser armazenados em variáveis para serem usados posteriormente no processamento do programa. Comandos de entrada são fundamentais para criar programas interativos que respondem às entradas dos usuários.
 
-### Comando leia no Portugol Studio
+### Comando LEIA no Portugol Studio
 No Portugol Studio, o comando leia é utilizado para ler dados fornecidos pelo usuário e armazená-los em variáveis. A função leia pausa a execução do programa até que o usuário digite o valor solicitado e pressione Enter. O valor digitado é então atribuído à variável especificada.
 
 **Sintaxe do Comando leia**
@@ -133,7 +133,7 @@ As estruturas condicionais mais comuns incluem:
 - **Senao Se:** Permite testar múltiplas condições em sequência.
 - **Escolha**: Seleciona um bloco de código para ser executado entre várias opções com base no valor de uma variável.
 
-### Comando se no Portugol Studio
+### Comando SE no Portugol Studio
 No Portugol Studio, o comando se é usado para implementar estruturas condicionais. Ele permite executar um bloco de código apenas se uma condição especificada for verdadeira. Caso a condição seja falsa, o programa pode pular esse bloco de código ou executar um bloco alternativo usando o comando senao.
 
 **Sintaxe do Comando se:**
