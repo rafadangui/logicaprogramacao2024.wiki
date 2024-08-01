@@ -8,6 +8,8 @@
 - [Atribuição](#atribuição)
 - [Entrada](#entrada)
 - [Saída](#saída)
+- [Operadores Comparativos](#Operadores-Comparativos)
+  - [Principais Operadores Comparativos](#Principais-Operadores-Comparativos)
 
 
 # Variáveis
@@ -139,5 +141,27 @@ Entrada em **algoritmos** refere-se ao processo de fornecer dados ao programa pa
 
 # Saída
 Saída em **algoritmos** refere-se ao processo de apresentar os resultados do processamento de dados para o usuário ou outro sistema. Em outras palavras, é como o programa comunica os resultados das operações realizadas com as entradas fornecidas. As saídas podem ser exibidas na tela, escritas em arquivos, enviadas para impressoras, ou transmitidas a outros dispositivos ou sistemas.
+
+[:arrow_up: Voltar ao início](#sumário)
+
+# Operadores Comparativos
+Operadores comparativos são utilizados em programação para comparar dois valores e determinar a relação entre eles. Eles são essenciais em expressões lógicas, que são frequentemente usadas em estruturas condicionais e loops para controlar o fluxo do programa com base nos resultados das comparações. Os operadores comparativos retornam valores booleanos: verdadeiro ou falso.
+
+## Principais Operadores Comparativos
+1. **Igual a (==):** Verifica se dois valores são iguais.
+2. **Diferente de (!=):** Verifica se dois valores são diferentes.
+3. **Maior que (>):** Verifica se um valor é maior que o outro.
+4. **Menor que (<):** Verifica se um valor é menor que o outro.
+5. **Maior ou igual a (>=):** Verifica se um valor é maior ou igual ao outro.
+6. **Menor ou igual a (<=):** Verifica se um valor é menor ou igual ao outro.
+
+Os operadores comparativos são usados da seguinte forma:
+
+- **==** para igual a
+- **!=** para diferente de
+- **\>** para maior que
+- **<** para menor que
+- **\>=** para maior ou igual a
+- **<=** para menor ou igual a
 
 [:arrow_up: Voltar ao início](#sumário)
