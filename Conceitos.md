@@ -8,6 +8,7 @@
 
 # Variáveis
 Variáveis são espaços na memória do computador destinados a armazenar valores que podem ser alterados durante a execução de um programa. Elas possuem um nome que serve para identificá-las e um tipo que define o tipo de dado que a variável pode armazenar. No Portugol temos os tipos: inteiro, real, cadeia e lógico.
+
 [:arrow_up: Voltar ao início](#sumário)
 
 ## Tipos Básicos de Dados no Portugol
