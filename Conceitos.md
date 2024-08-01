@@ -213,4 +213,5 @@ Os operadores lógicos são representados pelos seguintes símbolos:
 |----------------|-------|
 | verdadeiro     | falso |
 | falso          | verdadeiro |
+
 [:arrow_up: Voltar ao início](#sumário)
