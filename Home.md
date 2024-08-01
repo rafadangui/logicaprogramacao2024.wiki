@@ -27,6 +27,11 @@ Dentro do portugol, assim como nas linguagens de programação, temos conceitos 
 - [Atribuição](Conceitos#atribuição)
 - [Entrada](Conceitos#entrada)
 - [Saída](Conceitos#saída)
+- [Operadores Comparativos](Conceitos#Operadores-Comparativos)
+  - [Principais Operadores Comparativos](Conceitos#Principais-Operadores-Comparativos)
+- [Operadores Lógicos](Conceitos#Operadores-Lógicos)
+  - [Principais Operadores Lógicos](Conceitos#Principais-Operadores-Lógicos)
+  - [Tabela Verdade dos Operadores Lógicos](Conceitos#Tabela-Verdade-dos-Operadores-Lógicos)
 
 ### Comandos
 - [Comandos](Comandos#comandos)
