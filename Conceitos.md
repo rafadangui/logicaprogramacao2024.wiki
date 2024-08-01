@@ -1,10 +1,13 @@
 ## Sumário
 - [Variáveis](#variáveis)
-- [Tipos Básicos de Dados no Portugol](#Tipos-Básicos-de-Dados-no-Portugol)
-- [Inteiro](#Inteiro)
-- [Real](#Real)
-- [Cadeia](#Cadeia)
-- [Lógico](#Lógico)
+  - [Tipos Básicos de Dados no Portugol](#Tipos-Básicos-de-Dados-no-Portugol)
+  - [Inteiro](#Inteiro)
+  - [Real](#Real)
+  - [Cadeia](#Cadeia)
+  - [Lógico](#Lógico)
+- [Entrada](#entrada)
+- [Saída](#saída)
+
 
 # Variáveis
 Variáveis são espaços na memória do computador destinados a armazenar valores que podem ser alterados durante a execução de um programa. Elas possuem um nome que serve para identificá-las e um tipo que define o tipo de dado que a variável pode armazenar. No Portugol temos os tipos: inteiro, real, cadeia e lógico.
@@ -83,4 +86,14 @@ programa
     }
 }
 ```
+[:arrow_up: Voltar ao início](#sumário)
+
+# Entrada
+Entrada em **algoritmos** refere-se ao processo de fornecer dados ao programa para que ele possa processá-los e produzir resultados. As entradas podem vir de várias fontes, como o teclado, arquivos, sensores, ou outros dispositivos de entrada. Em programação, a entrada é crucial porque permite que os algoritmos sejam dinâmicos e interajam com o usuário ou outros sistemas.
+
+[:arrow_up: Voltar ao início](#sumário)
+
+# Saída
+Saída em **algoritmos** refere-se ao processo de apresentar os resultados do processamento de dados para o usuário ou outro sistema. Em outras palavras, é como o programa comunica os resultados das operações realizadas com as entradas fornecidas. As saídas podem ser exibidas na tela, escritas em arquivos, enviadas para impressoras, ou transmitidas a outros dispositivos ou sistemas.
+
 [:arrow_up: Voltar ao início](#sumário)
