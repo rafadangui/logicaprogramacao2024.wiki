@@ -39,3 +39,6 @@ Dentro do portugol, assim como nas linguagens de programação, temos conceitos 
   - [Comando escreva no Portugol Studio](Comandos#comando-escreva-no-portugol-studio)
 - [Comando de entrada](Comandos#comando-de-entrada)
   - [Comando leia no Portugol Studio](Comandos#Comando-leia-no-Portugol-Studio)
+- [Estruturas Condicionais](Comandos#Estruturas-Condicionais)
+  - [Tipos de Estruturas Condicionais](Comandos#Tipos-de-Estruturas-Condicionais)
+  - [Comando se no Portugol Studio](Comandos#Comando-se-no-Portugol-Studio)
