@@ -24,8 +24,8 @@ Dentro do portugol, assim como nas linguagens de programação, temos conceitos 
    - [Real](Conceitos#Real)
    - [Cadeia](Conceitos#Cadeia)
    - [Lógico](Conceitos#Lógico)
-- Entrada
-- Saída
+- [Entrada](Conceitos#entrada)
+- [Saída](Conceitos#saída)
 
 ### Comandos
 - Escreva
