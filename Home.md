@@ -19,7 +19,7 @@ Dentro do portugol, assim como nas linguagens de programação, temos conceitos 
 
 #### Conceitos
 - [Variáveis](#variáveis)
-   - [Tipos Básicos de Dados no Portugol](#Tipos-Básicos-de-Dados-no-Portugol)
+   - [Tipos Básicos de Dados no Portugol](Conceitos#Tipos-Básicos-de-Dados-no-Portugol)
    - [Inteiro](#Inteiro)
    - [Real](#Real)
    - [Cadeia](#Cadeia)
