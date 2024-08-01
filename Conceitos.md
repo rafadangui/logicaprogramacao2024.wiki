@@ -10,6 +10,9 @@
 - [Saída](#saída)
 - [Operadores Comparativos](#Operadores-Comparativos)
   - [Principais Operadores Comparativos](#Principais-Operadores-Comparativos)
+- [Operadores Lógicos](#Operadores-Lógicos)
+  - [Principais Operadores Lógicos](#Principais-Operadores-Lógicos)
+  - [Tabela Verdade dos Operadores Lógicos](#Tabela-Verdade-dos-Operadores-Lógicos)
 
 
 # Variáveis
@@ -165,3 +168,46 @@ Os operadores comparativos são usados da seguinte forma:
 - **<=** para menor ou igual a
 
 [:arrow_up: Voltar ao início](#sumário)
+
+# Operadores Lógicos
+Operadores lógicos são usados em programação para realizar operações lógicas em valores booleanos (verdadeiro ou falso). Eles são fundamentais para a construção de expressões lógicas complexas, que podem ser usadas em estruturas condicionais e loops para controlar o fluxo do programa com base em múltiplas condições.
+
+## Principais Operadores Lógicos
+Os principais operadores lógicos incluem:
+
+- **E (AND):** Retorna verdadeiro se ambas as condições forem verdadeiras.
+- **OU (OR):** Retorna verdadeiro se pelo menos uma das condições for verdadeira.
+- **NÃO (NOT):** Inverte o valor lógico, transformando verdadeiro em falso e vice-versa.
+
+Os operadores lógicos são representados pelos seguintes símbolos:
+
+- **e** para o operador lógico E.
+- **ou** para o operador lógico OU.
+- **nao** para o operador lógico NÃO.
+
+## Tabela Verdade dos Operadores Lógicos
+
+**Operador E (`e`)**
+
+| A (verdadeiro) | B (verdadeiro) | A e B |
+|----------------|----------------|-------|
+| verdadeiro     | verdadeiro     | verdadeiro |
+| verdadeiro     | falso          | falso      |
+| falso          | verdadeiro     | falso      |
+| falso          | falso          | falso      |
+
+**Operador OU (`ou`)**
+
+| A (verdadeiro) | B (verdadeiro) | A ou B |
+|----------------|----------------|--------|
+| verdadeiro     | verdadeiro     | verdadeiro |
+| verdadeiro     | falso          | verdadeiro |
+| falso          | verdadeiro     | verdadeiro |
+| falso          | falso          | falso      |
+
+**Operador NÃO (`nao`)**
+
+| A (verdadeiro) | nao A |
+|----------------|-------|
+| verdadeiro     | falso |
+| falso          | verdadeiro |
