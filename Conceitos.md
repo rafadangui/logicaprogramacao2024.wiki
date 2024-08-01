@@ -27,7 +27,7 @@ programa
     }
 }
 ````
-[:arrow_up: Voltar ao início](#conceitos)
+[:arrow_up: Voltar ao início](#sumário)
 
 ### Real
 O tipo real é utilizado para armazenar números com parte decimal. Exemplos: -10.5, 0.0, 3.14, 100.25.
