@@ -5,6 +5,7 @@
   - [Real](#Real)
   - [Cadeia](#Cadeia)
   - [Lógico](#Lógico)
+- [Atribuição](#atribuição)
 - [Entrada](#entrada)
 - [Saída](#saída)
 
@@ -86,6 +87,49 @@ programa
     }
 }
 ```
+[:arrow_up: Voltar ao início](#sumário)
+
+# Atribuição
+A atribuição de valores é um dos conceitos fundamentais em programação. A atribuição é o processo pelo qual um valor é armazenado em uma variável. Em um algoritmo, isso é feito usando um operador de atribuição, que no Portugol Studio é o símbolo =. A atribuição de valores permite que variáveis sejam inicializadas ou atualizadas durante a execução do programa.
+
+## Atribuição no Portugol Studio
+No Portugol Studio, a atribuição é feita utilizando o operador = para definir ou alterar o valor de uma variável. A sintaxe básica para a atribuição é:
+
+```portugol
+variavel = valor
+```
+Aqui, variável é o nome da variável que receberá o valor, e valor é o valor que será atribuído a ela. O tipo do valor deve ser compatível com o tipo da variável.
+
+Exemplos de Atribuição
+
+**Inteiro**
+```portugol
+inteiro idade
+idade = 25
+```
+Neste exemplo, uma variável do tipo inteiro chamada idade é declarada e recebe o valor 25.
+
+**Real**
+```portugol
+real salario
+salario = 1500.75
+```
+Aqui, uma variável do tipo real chamada salario é declarada e recebe o valor 1500.75.
+
+**Cadeia**
+```portugol
+cadeia nome
+nome = "João"
+````
+Neste exemplo, uma variável do tipo cadeia chamada nome é declarada e recebe o valor "João".
+
+**Lógico**
+```portugol
+logico ativo
+ativo = verdadeiro
+```
+Aqui, uma variável do tipo lógico chamada ativo é declarada e recebe o valor verdadeiro.
+
 [:arrow_up: Voltar ao início](#sumário)
 
 # Entrada
