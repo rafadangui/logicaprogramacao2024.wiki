@@ -30,7 +30,7 @@ Dentro do portugol, assim como nas linguagens de programação, temos conceitos 
 
 ### Comandos
 - [Comandos](Comandos#comandos)
-- [Comando de Saída](#comando-de-saída)
-  - [Comando escreva no Portugol Studio](#comando-escreva-no-portugol-studio)
-- [Comando de entrada](#comando-de-entrada)
-  - [Comando leia no Portugol Studio](#Comando-leia-no-Portugol-Studio)
+- [Comando de Saída](Comandos#comando-de-saída)
+  - [Comando escreva no Portugol Studio](Comandos#comando-escreva-no-portugol-studio)
+- [Comando de entrada](Comandos#comando-de-entrada)
+  - [Comando leia no Portugol Studio](Comandos#Comando-leia-no-Portugol-Studio)
