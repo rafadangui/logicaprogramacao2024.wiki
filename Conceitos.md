@@ -185,6 +185,8 @@ Os operadores lógicos são representados pelos seguintes símbolos:
 - **ou** para o operador lógico OU.
 - **nao** para o operador lógico NÃO.
 
+[:arrow_up: Voltar ao início](#sumário)
+
 ## Tabela Verdade dos Operadores Lógicos
 
 **Operador E (`e`)**
@@ -211,3 +213,4 @@ Os operadores lógicos são representados pelos seguintes símbolos:
 |----------------|-------|
 | verdadeiro     | falso |
 | falso          | verdadeiro |
+[:arrow_up: Voltar ao início](#sumário)
