@@ -4,6 +4,9 @@
   - [Comando escreva no Portugol Studio](#comando-escreva-no-portugol-studio)
 - [Comando de entrada](#comando-de-entrada)
   - [Comando leia no Portugol Studio](#Comando-leia-no-Portugol-Studio)
+- [Estruturas Condicionais](#Estruturas-Condicionais)
+  - [Tipos de Estruturas Condicionais](#Tipos-de-Estruturas-Condicionais)
+  - [Comando se no Portugol Studio](#Comando-se-no-Portugol-Studio)
 
 # Comandos
 Comandos em **algoritmos** são instruções que dizem ao computador o que fazer. Eles formam a base da lógica de um programa e determinam a sequência de ações que o computador executa para alcançar um objetivo específico. Comandos podem incluir declarações de variáveis, atribuições, operações aritméticas, exibições de resultados, e controle de fluxo como loops e condicionais.
@@ -108,4 +111,60 @@ programa
     }
 }
 ```
+[:arrow_up: Voltar ao início](#sumário)
+
+## Estruturas Condicionais
+Estruturas condicionais são construções em **algoritmos** que permitem a execução de diferentes blocos de código com base na avaliação de uma ou mais condições. Elas são fundamentais para a tomada de decisões nos programas, possibilitando que o fluxo de execução varie conforme valores específicos ou estados de variáveis. Em outras palavras, estruturas condicionais permitem que um programa responda de maneira adequada a diferentes situações.
+
+Ilustração de algoritmo sem estrutura condicionais
+
+![image](https://github.com/user-attachments/assets/ca5a4437-1bd0-45fc-8198-192090e1ef6f)
+
+Ilustração de algoritmo com estrutura condicionais
+
+![image](https://github.com/user-attachments/assets/5097d075-531e-4e11-bcce-bf06e5ea0242)
+
+
+### Tipos de Estruturas Condicionais
+As estruturas condicionais mais comuns incluem:
+
+- **Se:** Executa um bloco de código se uma condição for verdadeira.
+- **Se-Senao:** Executa um bloco de código se uma condição for verdadeira e outro bloco se for falsa.
+- **Senao Se:** Permite testar múltiplas condições em sequência.
+- **Escolha**: Seleciona um bloco de código para ser executado entre várias opções com base no valor de uma variável.
+
+### Comando se no Portugol Studio
+No Portugol Studio, o comando se é usado para implementar estruturas condicionais. Ele permite executar um bloco de código apenas se uma condição especificada for verdadeira. Caso a condição seja falsa, o programa pode pular esse bloco de código ou executar um bloco alternativo usando o comando senao.
+
+**Sintaxe do Comando se:**
+```portugol
+se (condicao) {
+    // Bloco de código a ser executado se a condição for verdadeira
+}
+```
+**condicao:** Uma expressão lógica que será avaliada. Se a expressão for verdadeira, o bloco de código dentro do se será executado. Se for falsa, o bloco de código dentro do senao (se existir) será executado.
+
+**Exemplo Completo:**
+
+```portugol
+programa
+{
+    // Função principal do programa
+    funcao inicio()
+    {
+        // Declaração de variáveis
+        inteiro idade
+
+        // Comando de entrada: leitura de valores fornecidos pelo usuário
+        escreva("Digite a sua idade: ")
+        leia(idade)  // Lê um valor inteiro e armazena na variável 'idade'
+
+        // Comando condicional: verifica se a pessoa é maior de idade
+        se (idade >= 18) {
+            escreva("Você é maior de idade.\n")
+        }
+    }
+}
+```
+
 [:arrow_up: Voltar ao início](#sumário)
