@@ -18,12 +18,12 @@ Portugol como método ou pseudolinguagem permite a qualquer pessoa falante de po
 Dentro do portugol, assim como nas linguagens de programação, temos conceitos fundamentais para que possamos desenvolver os algoritmos de uma forma eficiente, bem como comandos que nos auxiliam nessa tarefa.
 
 #### Conceitos
-- [Variáveis](#variáveis)
+- [Variáveis](Conceitos#variáveis)
    - [Tipos Básicos de Dados no Portugol](Conceitos#Tipos-Básicos-de-Dados-no-Portugol)
-   - [Inteiro](#Inteiro)
-   - [Real](#Real)
-   - [Cadeia](#Cadeia)
-   - [Lógico](#Lógico)
+   - [Inteiro](Conceitos#Inteiro)
+   - [Real](Conceitos#Real)
+   - [Cadeia](Conceitos#Cadeia)
+   - [Lógico](Conceitos#Lógico)
 - Entrada
 - Saída
 
