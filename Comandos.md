@@ -9,7 +9,7 @@
   - [Comando SE em Portugol](#Comando-se-em-algoritmos)
   - [Comando SE-SENAO em Portugol](#Comando-SE-SENAO-em-Portugol)
   - [Comando SENAO-SE em Portugol](#Comando-SENAO-SE-em-Portugol)
-- Estruturas de Repetições](Comandos#Estrutura de Repeticao)
+- Estruturas de Repeticoes](Comandos#Estrutura de Repeticao)
   - [Comando PARA](#Estrutura-de-Repeticao)
   - [Comando FAcA](#Estrutura-de-Repeticao)
   - [Comando FACA_ENQUANTO](#Estrutura-de-Repeticao)
