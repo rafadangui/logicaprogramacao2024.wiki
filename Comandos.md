@@ -257,6 +257,14 @@ programa
 [:arrow_up: Voltar ao início](#sumário)
 
 # [Estruturas de Repeticoes](Comandos#Estrutura-de-Repeticao)
+
+Estrutura de Repetição é uma estrutura que permite que uma sequência de comandos seja executada repetidamente até que uma determinada condição de interrupção seja satisfeita.
+Independente da estrutura, ela contém quatro elementos fundamentais:
+- **Inicialização:* código que determina a condição inicial da repetição.
+- **Condição:* expressão lógica que determina se a execução do corpo deve continuar ou encerrar.
+- **Corpo:* bloco de instruções que serão executadas repetidamente
+- **Iteração/Atualização:* Instrução executada após a execução do corpo e que atualizará. 
+
   ## [Comando PARA](#Estrutura-de-Repeticao)
   ## [Comando FACA](#Estrutura-de-Repeticao)
   ## [Comando FACA_ENQUANTO](#Estrutura-de-Repeticao)
