@@ -9,10 +9,10 @@
   - [Comando SE em Portugol](#Comando-se-em-algoritmos)
   - [Comando SE-SENAO em Portugol](#Comando-SE-SENAO-em-Portugol)
   - [Comando SENAO-SE em Portugol](#Comando-SENAO-SE-em-Portugol)
-- [Estruturas de Repeticoes](Comandos#Estrutura-de-Repeticao)
-  - [Comando PARA](#Estrutura-de-Repeticao)
-  - [Comando FACA](#Estrutura-de-Repeticao)
-  - [Comando FACA_ENQUANTO](#Estrutura-de-Repeticao)
+- [Estruturas de Repeticoes](#Estrutura-de-Repeticao)
+  - [Comando PARA](#Comando-PARA)
+  - [Comando FACA](#Comando-FACA)
+  - [Comando FACA_ENQUANTO](#Comando-FACA_ENQUANTO)
 
 # Comandos
 Comandos em **algoritmos** são instruções que dizem ao computador o que fazer. Eles formam a base da lógica de um programa e determinam a sequência de ações que o computador executa para alcançar um objetivo específico. Comandos podem incluir declarações de variáveis, atribuições, operações aritméticas, exibições de resultados, e controle de fluxo como loops e condicionais.
@@ -256,7 +256,7 @@ programa
 ```
 [:arrow_up: Voltar ao início](#sumário)
 
-# [Estruturas de Repeticoes](Comandos#Estrutura-de-Repeticao)
+# Estruturas de Repetições
 
 **Estrutura de Repetição** é um bloco de código que permite a execução contínua de uma sequência de comandos, repetidamente, até que uma condição específica de término seja atendida.
 
@@ -268,7 +268,8 @@ Independentemente do tipo de estrutura de repetição utilizada, quatro elemento
 - **Iteração/Atualização:** Ação executada ao final de cada ciclo, responsável por modificar o estado da repetição, geralmente atualizando uma variável, permitindo que o ciclo avance.
 
 Esse texto dá uma explicação mais fluida e enfatiza a importância de cada componente.
-## [Comando PARA](#Estrutura-de-Repeticao)
+
+## Comando PARA
 **Estrutura de Repetição - PARA:** É utilizada quando o número de repetições é conhecido previamente, durante a elaboração do algoritmo, ou quando pode ser determinado de forma clara no momento da execução.
 exemplo no portugol
 
@@ -298,5 +299,7 @@ programa
 }
 ```
 
-## [Comando FACA](#Estrutura-de-Repeticao)
-## [Comando FACA_ENQUANTO](#Estrutura-de-Repeticao)
+[:arrow_up: Voltar ao início](#sumário)
+
+## Comando FACA
+## Comando FACA_ENQUANTO
