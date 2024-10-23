@@ -32,7 +32,7 @@ Dentro do portugol, assim como nas linguagens de programação, temos conceitos 
 - [Operadores Lógicos](Conceitos#Operadores-Lógicos)
   - [Principais Operadores Lógicos](Conceitos#Principais-Operadores-Lógicos)
   - [Tabela Verdade dos Operadores Lógicos](Conceitos#Tabela-Verdade-dos-Operadores-Lógicos)
-
+- Estruturas de Repetições
 ### Comandos
 - [Comandos](Comandos#comandos)
 - [Comando de Saída](Comandos#comando-de-saída)
