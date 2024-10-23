@@ -11,7 +11,7 @@
   - [Comando SENAO-SE em Portugol](#Comando-SENAO-SE-em-Portugol)
 - [Estruturas de Repeticoes](Comandos#Estrutura-de-Repeticao)
   - [Comando PARA](#Estrutura-de-Repeticao)
-  - [Comando FAcA](#Estrutura-de-Repeticao)
+  - [Comando FACA](#Estrutura-de-Repeticao)
   - [Comando FACA_ENQUANTO](#Estrutura-de-Repeticao)
 
 # Comandos
@@ -258,5 +258,5 @@ programa
 
 # [Estruturas de Repeticoes](Comandos#Estrutura-de-Repeticao)
   ## [Comando PARA](#Estrutura-de-Repeticao)
-  ## [Comando FAcA](#Estrutura-de-Repeticao)
+  ## [Comando FACA](#Estrutura-de-Repeticao)
   ## [Comando FACA_ENQUANTO](#Estrutura-de-Repeticao)
