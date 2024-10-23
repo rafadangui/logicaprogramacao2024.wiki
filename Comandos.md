@@ -278,9 +278,9 @@ Sintaxe no Portugol:
 	Bloco de comandos
    }
 ```
-- **Inicialização:** Executado somente uma vez, na entrada do bloco
-- **Condição:** Testado a cada repetição, se a condição for verdadeira executa o bloco de comandos, se for falsa, o bloco não é executado
-- **Atualização:** executado ao final do bloco de comandos
+- **Inicialização:** Executado somente uma vez, na entrada do bloco.
+- **Condição:** Testado a cada repetição, se a condição for verdadeira executa o bloco de comandos, se for falsa, o bloco não é executado.
+- **Atualização:** executado ao final do bloco de comandos.
 
 Exemplo de algoritmo que escreve uma lista de três números na tela. 
 ```portugol 
