@@ -267,8 +267,6 @@ Independentemente do tipo de estrutura de repetição utilizada, quatro elemento
 - **Corpo:** Conjunto de comandos que será executado a cada repetição.
 - **Iteração/Atualização:** Ação executada ao final de cada ciclo, responsável por modificar o estado da repetição, geralmente atualizando uma variável, permitindo que o ciclo avance.
 
-Esse texto dá uma explicação mais fluida e enfatiza a importância de cada componente.
-
 ## Comando PARA
 **Estrutura de Repetição - PARA:** É utilizada quando o número de repetições é conhecido previamente, durante a elaboração do algoritmo, ou quando pode ser determinado de forma clara no momento da execução.
 exemplo no portugol
