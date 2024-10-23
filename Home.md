@@ -44,4 +44,7 @@ Dentro do portugol, assim como nas linguagens de programação, temos conceitos 
   - [Comando SE em Portugol](Comandos#Comando-se-em-algoritmos)
   - [Comando SE-SENAO em Portugol](Comandos#Comando-SE-SENAO-em-Portugol)
   - [Comando SENAO-SE em Portugol](Comandos#Comando-SENAO-SE-em-Portugol)
-  - [Estruturas de Repetições](Comandos#Estrutura de Repetição PARA)
+  - [Estruturas de Repetições](Comandos#Estrutura de Repetição)
+  - [Comando PARA](Comandos#Estrutura de Repetição)
+  - [Comando FAÇA](Comandos#Estrutura de Repetição)
+  - [Comando FAÇA ENQUANTO](Comandos#Estrutura de Repetição)
