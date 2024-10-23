@@ -258,13 +258,45 @@ programa
 
 # [Estruturas de Repeticoes](Comandos#Estrutura-de-Repeticao)
 
-Estrutura de Repetição é uma estrutura que permite que uma sequência de comandos seja executada repetidamente até que uma determinada condição de interrupção seja satisfeita.
-Independente da estrutura, ela contém quatro elementos fundamentais:
-- **Inicialização:* código que determina a condição inicial da repetição.
-- **Condição:* expressão lógica que determina se a execução do corpo deve continuar ou encerrar.
-- **Corpo:* bloco de instruções que serão executadas repetidamente
-- **Iteração/Atualização:* Instrução executada após a execução do corpo e que atualizará. 
+**Estrutura de Repetição** é um bloco de código que permite a execução contínua de uma sequência de comandos, repetidamente, até que uma condição específica de término seja atendida.
 
-  ## [Comando PARA](#Estrutura-de-Repeticao)
-  ## [Comando FACA](#Estrutura-de-Repeticao)
-  ## [Comando FACA_ENQUANTO](#Estrutura-de-Repeticao)
+Independentemente do tipo de estrutura de repetição utilizada, quatro elementos fundamentais estão sempre presentes:
+
+- **Inicialização:** Define o valor inicial das variáveis envolvidas na repetição, preparando o ambiente para a primeira execução.
+- **Condição:** Uma expressão lógica que é avaliada a cada iteração. Se verdadeira, o bloco de instruções continua a ser executado; caso contrário, o ciclo é interrompido.
+- **Corpo:** Conjunto de comandos que será executado a cada repetição.
+- **Iteração/Atualização:** Ação executada ao final de cada ciclo, responsável por modificar o estado da repetição, geralmente atualizando uma variável, permitindo que o ciclo avance.
+
+Esse texto dá uma explicação mais fluida e enfatiza a importância de cada componente.
+## [Comando PARA](#Estrutura-de-Repeticao)
+**Estrutura de Repetição - PARA:** É utilizada quando o número de repetições é conhecido previamente, durante a elaboração do algoritmo, ou quando pode ser determinado de forma clara no momento da execução.
+exemplo no portugol
+
+Sintaxe no Portugol:
+```portugol
+   para ( <inicialização>  ;  <condição>  ;  <atualização> )
+   {
+	Bloco de comandos
+   }
+```
+- **Inicialização:** Executado somente uma vez, na entrada do bloco
+- **Condição:** Testado a cada repetição, se a condição for verdadeira executa o bloco de comandos, se for falsa, o bloco não é executado
+- **Atualização:** executado ao final do bloco de comandos
+
+Exemplo de algoritmo que escreve uma lista de três números na tela. 
+```portugol 
+programa 
+{
+	funcao inicio() 
+	{
+		inteiro contador
+		para (contador = 1; contador <= 3; contador++) 
+		{
+			escreva (contador, "\n")
+		}
+	}
+}
+```
+
+## [Comando FACA](#Estrutura-de-Repeticao)
+## [Comando FACA_ENQUANTO](#Estrutura-de-Repeticao)
