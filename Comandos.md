@@ -10,9 +10,9 @@
   - [Comando SE-SENAO em Portugol](#Comando-SE-SENAO-em-Portugol)
   - [Comando SENAO-SE em Portugol](#Comando-SENAO-SE-em-Portugol)
 - Estruturas de Repetições](Comandos#Estrutura de Repetição)
-  - [Comando PARA](#Estrutura de Repetição)
-  - [Comando FAÇA](#Estrutura de Repetição)
-  - [Comando FAÇA ENQUANTO](#Estrutura de Repetição)
+  - [Comando PARA](#Estrutura-de-Repeticao)
+  - [Comando FAcA](#Estrutura-de-Repeticao)
+  - [Comando FACA_ENQUANTO](#Estrutura-de-Repeticao)
 
 # Comandos
 Comandos em **algoritmos** são instruções que dizem ao computador o que fazer. Eles formam a base da lógica de um programa e determinam a sequência de ações que o computador executa para alcançar um objetivo específico. Comandos podem incluir declarações de variáveis, atribuições, operações aritméticas, exibições de resultados, e controle de fluxo como loops e condicionais.
