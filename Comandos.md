@@ -256,7 +256,7 @@ programa
 ```
 [:arrow_up: Voltar ao início](#sumário)
 
-- [Estruturas de Repeticoes](Comandos#Estrutura-de-Repeticao)
-  - [Comando PARA](#Estrutura-de-Repeticao)
-  - [Comando FAcA](#Estrutura-de-Repeticao)
-  - [Comando FACA_ENQUANTO](#Estrutura-de-Repeticao)
+# [Estruturas de Repeticoes](Comandos#Estrutura-de-Repeticao)
+  ## [Comando PARA](#Estrutura-de-Repeticao)
+  ## [Comando FAcA](#Estrutura-de-Repeticao)
+  ## [Comando FACA_ENQUANTO](#Estrutura-de-Repeticao)
