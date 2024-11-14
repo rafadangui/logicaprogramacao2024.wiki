@@ -11,7 +11,7 @@
   - [Comando SENAO-SE em Portugol](#Comando-SENAO-SE-em-Portugol)
 - [Estruturas de Repetições](#Estruturas-de-Repetições)
   - [Comando PARA](#Comando-PARA)
-  - [Comando FACA](#Comando-FACA)
+  - [Comando FACA](#Comando-ENQUANTO)
   - [Comando FACA_ENQUANTO](#Comando-FACA_ENQUANTO)
 
 # Comandos
@@ -300,8 +300,8 @@ programa
 [:arrow_up: Voltar ao início](#sumário)
 
 ## Comando ENQUANTO
-A estrutura de repetição **ENQUANTO** é recomendada quando o número de repetições é desconhecido e depende de uma condição específica para ser interrompida. Essa condição funciona como uma "chave" (um teste ou flag) que controla o fim da repetição.  
-Na estrutura **ENQUANTO**, a condição é avaliada no início de cada ciclo, e o bloco de comandos só é executado se a condição for **verdadeira**.
+* A estrutura de repetição **ENQUANTO** é recomendada quando o número de repetições é desconhecido e depende de uma condição específica para ser interrompida. Essa condição funciona como uma "chave" (um teste ou flag) que controla o fim da repetição.  
+* Na estrutura **ENQUANTO**, a condição é avaliada no início de cada ciclo, e o bloco de comandos só é executado se a condição for **verdadeira**.
 
 Exemplo em Portugol:
 
@@ -325,10 +325,10 @@ programa
 ```
 
 Explicação para entender o Exemplo:  
-Neste exemplo, o programa usa a estrutura **ENQUANTO** para imprimir uma contagem de 1 a 5.
-A variável `contador` inicia com o valor 1, e a cada repetição o valor é incrementado em 1.
-Quando `contador` chega a 6, a condição `(contador <= 5)` se torna falsa e a repetição é interrompida.
+* Neste exemplo, o programa usa a estrutura **ENQUANTO** para imprimir uma contagem de 1 a 5.
+* A variável `contador` inicia com o valor 1, e a cada repetição o valor é incrementado em 1.
+* Quando `contador` chega a 6, a condição `(contador <= 5)` se torna falsa e a repetição é interrompida.
 
 
-
+[:arrow_up: Voltar ao início](#sumário)
 ## Comando FACA_ENQUANTO
