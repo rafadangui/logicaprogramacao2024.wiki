@@ -308,22 +308,17 @@ Exemplo em Portugol:
 ```portugol
 programa
 {
-	
 	funcao inicio()
-	{
-		
+	{	
 	inteiro contador= 1
-	
+
 	enquanto (contador <= 5){
-	 escreva("Contagem: ", contador, "\n")
-    		contador = contador + 1	
-    		
+	    escreva("Contagem: ", contador, "\n")
+    	       contador = contador + 1	
 	}
-   
    }
 }
 ```
-
 Explicação para entender o Exemplo:  
 * Neste exemplo, o programa usa a estrutura **ENQUANTO** para imprimir uma contagem de 1 a 5.
 * A variável `contador` inicia com o valor 1, e a cada repetição o valor é incrementado em 1.
