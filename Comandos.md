@@ -299,5 +299,36 @@ programa
 
 [:arrow_up: Voltar ao início](#sumário)
 
-## Comando FACA
+## Comando ENQUANTO
+A estrutura de repetição **ENQUANTO** é recomendada quando o número de repetições é desconhecido e depende de uma condição específica para ser interrompida. Essa condição funciona como uma "chave" (um teste ou flag) que controla o fim da repetição.  
+Na estrutura **ENQUANTO**, a condição é avaliada no início de cada ciclo, e o bloco de comandos só é executado se a condição for **verdadeira**.
+
+Exemplo em Portugol:
+
+```portugol
+programa
+{
+	
+	funcao inicio()
+	{
+		
+	inteiro contador= 1
+	
+	enquanto (contador <= 5){
+	 escreva("Contagem: ", contador, "\n")
+    		contador = contador + 1	
+    		
+	}
+   
+   }
+}
+```
+
+Explicação para entender o Exemplo:  
+Neste exemplo, o programa usa a estrutura **ENQUANTO** para imprimir uma contagem de 1 a 5.
+A variável `contador` inicia com o valor 1, e a cada repetição o valor é incrementado em 1.
+Quando `contador` chega a 6, a condição `(contador <= 5)` se torna falsa e a repetição é interrompida.
+
+
+
 ## Comando FACA_ENQUANTO
