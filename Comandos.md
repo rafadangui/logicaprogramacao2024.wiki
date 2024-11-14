@@ -12,7 +12,7 @@
 - [Estruturas de Repetições](#Estruturas-de-Repetições)
   - [Comando PARA](#Comando-PARA)
   - [Comando FACA](#Comando-ENQUANTO)
-  - [Comando FACA_ENQUANTO](#Comando-FACA_ENQUANTO)
+  - [Comando FACA_ENQUANTO](#Comando-ENQUANTO_FACA)
 
 # Comandos
 Comandos em **algoritmos** são instruções que dizem ao computador o que fazer. Eles formam a base da lógica de um programa e determinam a sequência de ações que o computador executa para alcançar um objetivo específico. Comandos podem incluir declarações de variáveis, atribuições, operações aritméticas, exibições de resultados, e controle de fluxo como loops e condicionais.
@@ -326,4 +326,4 @@ Explicação para entender o Exemplo:
 
 
 [:arrow_up: Voltar ao início](#sumário)
-## Comando FACA_ENQUANTO
+## Comando ENQUANTO_FACA
