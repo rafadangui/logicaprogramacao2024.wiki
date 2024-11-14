@@ -300,7 +300,7 @@ programa
 [:arrow_up: Voltar ao início](#sumário)
 
 ## Comando ENQUANTO
-* A estrutura de repetição **ENQUANTO** é recomendada quando o número de repetições é desconhecido e depende de uma condição específica para ser interrompida. Essa condição funciona como uma "chave" (um teste ou flag) que controla o fim da repetição.  
+* A estrutura de repetição **ENQUANTO** é recomendada quando o número de repetições é desconhecido e depende de uma condição específica para ser interrompida. * Essa condição funciona como uma "chave" (um teste ou flag) que controla o fim da repetição.  
 * Na estrutura **ENQUANTO**, a condição é avaliada no início de cada ciclo, e o bloco de comandos só é executado se a condição for **verdadeira**.
 
 Exemplo em Portugol:
