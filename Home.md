@@ -47,4 +47,3 @@ Dentro do portugol, assim como nas linguagens de programação, temos conceitos 
 - [Estruturas de Repetições](Comandos#Estruturas-de-Repetições)
   - [Comando PARA](Comandos#Comando-PARA)
   - [Comando FACA](Comandos#Comando-FACA)
-  - [Comando FACA_ENQUANTO](Comandos#Comando-FACA_ENQUANTO)
