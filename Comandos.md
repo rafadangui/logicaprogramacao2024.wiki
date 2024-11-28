@@ -324,4 +324,4 @@ Explicação para entender o Exemplo:
 
 
 [:arrow_up: Voltar ao início](#sumário)
-## Comando ENQUANTO_FACA
+## Comando ENQUANTO
